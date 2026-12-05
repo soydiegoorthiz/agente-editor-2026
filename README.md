@@ -57,3 +57,6 @@ Claude delegará en **agente-editor-2026**, que usa las skills y entrega el MP4 
 **Terceros:** `three.js` (MIT), fuentes con licencia SIL Open Font License y el modelo RobustVideoMatting (GPL-3.0, se descarga aparte).
 
 Este repositorio es de uso público y gratuito; no está a la venta.
+
+## Licencia
+La parte de autoría propia está bajo licencia MIT (ver `LICENSE`). Las skills de Viegas Estudio y los componentes de terceros conservan sus propias condiciones y no quedan cubiertos por la licencia MIT.
