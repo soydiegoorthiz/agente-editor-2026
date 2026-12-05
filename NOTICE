@@ -1,0 +1,9 @@
+Scope: this license covers only the parts authored by Diego Orthiz:
+`agents/agente-editor-2026.md`, `skills/capcut-editor/`, `herramientas/`,
+`plantillas/` and `instalar.ps1`.
+
+It does NOT cover `skills/editar-reels-claude/`, `skills/motion-graphics-claude/`
+and `skills/estilo-pixel/`, which are © Viegas Estudio and keep their original
+terms (free to use in your videos, including for clients; not for resale), nor
+the third-party components they include (three.js under MIT, fonts under the
+SIL Open Font License), each under its own license.
