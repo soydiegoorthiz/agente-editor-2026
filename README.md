@@ -29,7 +29,7 @@ instalar.ps1                   Copia el agente y las skills a ~/.claude
 ## Instalación
 
 ```powershell
-git clone https://github.com/<tu-usuario>/agente-editor-2026.git
+git clone https://github.com/diegoorthiz/agente-editor-2026.git
 cd agente-editor-2026
 powershell -ExecutionPolicy Bypass -File .\instalar.ps1
 ```
