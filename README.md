@@ -48,6 +48,12 @@ En Claude Code, pide por ejemplo:
 
 Claude delegará en **agente-editor-2026**, que usa las skills y entrega el MP4 final.
 
-## Créditos
+## Autoría y créditos
 
-Las skills `editar-reels-claude`, `motion-graphics-claude` y `estilo-pixel` parten del kit gratuito de **Viegas Estudio**. `three.js` se incluye con su licencia MIT en `skills/motion-graphics-claude/motor/vendor/`.
+**Autoría propia ([@diegoorthiz](https://github.com/diegoorthiz)):** el agente `agents/agente-editor-2026.md`, la skill `capcut-editor`, las herramientas (`herramientas/`) y las plantillas (`plantillas/`).
+
+**Skills de [Viegas Estudio](https://viegasestudio.com):** `editar-reels-claude`, `motion-graphics-claude` y `estilo-pixel` son obra de **Viegas Estudio** (kit gratuito de Viegas Academy FREE) y todo el mérito es suyo. Se incluyen aquí para que el agente funcione completo, con sus avisos originales intactos (`LEEME`, `LICENCIAS`). Según sus condiciones, puedes usarlas en tus vídeos, también de clientes, pero **no se pueden revender**. La persona de los vídeos de ejemplo de `estilo-pixel` es Diego Viegas.
+
+**Terceros:** `three.js` (MIT), fuentes con licencia SIL Open Font License y el modelo RobustVideoMatting (GPL-3.0, se descarga aparte).
+
+Este repositorio es de uso público y gratuito; no está a la venta.
