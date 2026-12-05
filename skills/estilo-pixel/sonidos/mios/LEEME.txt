@@ -1,0 +1,1 @@
+Pon aquí tus propios sonidos (wav o mp3) con el mismo nombre que los de la carpeta «nuevos». Se usan en lugar de los de la skill. Revisa su licencia.

@@ -1,0 +1,23 @@
+# Dependencias y entornos (se instalan en cada equipo)
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Modelos de IA (pesan más de 100 MB; se descargan aparte)
+models/
+*.torchscript
+*.pt
+*.pth
+*.onnx
+
+# Claves y configuración local
+.env
+*.key
+
+# Trabajo de clientes y renders
+*.mov
+render/
+salida/
+trabajo/

@@ -1,0 +1,12 @@
+ESTILO PÍXEL CON CLAUDE · Viegas Estudio · versión 2
+
+1. Copia la carpeta «estilo-pixel» dentro de .claude/skills
+   (Windows: C:\Users\TU-USUARIO\.claude\skills · Mac: ~/.claude/skills)
+   O pásale este zip a Claude Code y dile: «instala esta skill».
+2. Abre un chat nuevo y pide el reel completo con tu vídeo, o solo una pieza:
+   «hazme un gancho en estilo píxel que diga CAFÉ».
+3. Los prompts para copiar están en reel/prompts.md y la guía visual en https://viegasestudio.com/estilo-pixel/
+
+Código, letra Tesela Pixel y sonidos: Viegas Estudio. Úsalos en tus vídeos, también de clientes; no los revendas.
+Inter Display: SIL Open Font License (motor/f/OFL-InterDisplay.txt). El modelo de recorte (Robust Video Matting, GPL-3.0) no va dentro: se descarga aparte, con tu permiso.
+La persona de los ejemplos es Diego Viegas: es solo un ejemplo, usa tu propio vídeo.
